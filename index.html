@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Callaghan Lawncare — local grass cutting and garden tidy-ups in Ellesmere Port. Available Thursday, Friday, and Saturday. Reduced rates for elderly clients." />
+  <title>Callaghan Lawncare | Ellesmere Port</title>
+
+  <!-- Google Fonts: Inter for body, Poppins for headings -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="CallaghanLawncareLogo-removebg-preview.png">
+</head>
+<body>
+
+  <!-- =====================================================
+       SECTION 1 — NAVIGATION
+       Fixed top bar with business name and nav links.
+       Hamburger menu shown on mobile via JS toggle.
+  ====================================================== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <!-- Logo image replaces the text. alt="Callaghan Lawncare" gives screen
+           readers and search engines the same information the text previously did.
+           To swap the logo, replace CallaghanLawncareLogo.png — no code changes needed. -->
+      <a href="#hero" class="nav__logo">
+        <img src="Images/CallaghanLawncareLogo-removebg-preview.png" alt="Callaghan Lawncare" />
+      </a>
+
+      <!-- Hamburger button — visible on mobile only -->
+      <button class="nav__hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav__links" id="navLinks" aria-label="Main navigation">
+        <a href="#services" class="nav__link">Services</a>
+        <a href="#work" class="nav__link">Our Work</a>
+        <a href="#about" class="nav__link">About</a>
+        <a href="#quote" class="nav__cta">Get a Free Quote</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- =====================================================
+       SECTION 2 — HERO
+       Full-viewport section with background image placeholder
+       and a diagonal clip-path on the bottom edge.
+  ====================================================== -->
+  <section class="hero" id="hero">
+    <!-- Hero background image: Grass4.jpg
+         To swap the photo, update the background-image URL in style.css (.hero__bg). -->
+    <div class="hero__bg"></div>
+
+    <!-- Dark overlay: 40% opacity black over the background for text legibility -->
+    <div class="hero__overlay"></div>
+
+    <div class="hero__content">
+      <h1 class="hero__heading">Clean cuts.<br />Honest work.</h1>
+      <p class="hero__sub">Local grass cutting and garden tidy-ups in Ellesmere Port</p>
+      <div class="hero__buttons">
+        <a href="#quote" class="btn btn--hero-primary">Get a Free Quote</a>
+        <a href="tel:07361701609" class="btn btn--hero-outline">Call Ben: 07361701609</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       SECTION 3 — SERVICES
+       Asymmetric layout: heading offset left, cards right.
+  ====================================================== -->
+  <section class="services" id="services">
+    <div class="services__inner">
+      <div class="services__intro">
+        <h2 class="section-heading">What I Offer</h2>
+        <p class="services__lead">Straightforward, reliable work at honest prices — whether you need a regular cut or a one-off tidy-up.</p>
+      </div>
+
+      <div class="services__cards">
+        <!-- Card 1 — Grass Cutting -->
+        <div class="service-card">
+          <div class="service-card__icon">✂️</div>
+          <h3 class="service-card__title">Grass Cutting</h3>
+          <p class="service-card__desc">Regular and one-off cuts available. Using a push mower for a clean, neat finish your lawn will thank you for.</p>
+        </div>
+
+        <!-- Card 2 — Garden Tidy-Ups -->
+        <div class="service-card">
+          <div class="service-card__icon">🌿</div>
+          <h3 class="service-card__title">Garden Tidy-Ups</h3>
+          <p class="service-card__desc">Overgrown areas cleared, general tidying, and strimming. Get your garden back to looking its best.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Reduced rates note below both columns -->
+    <p class="services__note">Reduced rates available for elderly and vulnerable clients 💚</p>
+  </section>
+
+
+  <!-- =====================================================
+       SECTION 4 — OUR WORK GALLERY
+       Pure CSS grid of real job photos — no JavaScript needed.
+       figure/figcaption is the correct semantic element for a
+       labelled image: the browser (and screen readers) know the
+       caption belongs to the image, which helps accessibility
+       and search engines understand the content.
+  ====================================================== -->
+  <section class="work" id="work">
+    <div class="work__inner">
+      <h2 class="section-heading">Our Work</h2>
+
+      <!-- 2-column grid on desktop, single column below 768 px.
+           All sizing is in style.css — nothing here needs JS. -->
+      <div class="work__gallery">
+
+        <!-- figure is the correct semantic container for a standalone image.
+             alt text on each img carries the description for screen readers
+             and search engines. loading="lazy" on every image defers the
+             network request until the image is near the viewport, reducing
+             initial page weight — the browser handles timing natively. -->
+
+        <figure class="work__figure">
+          <img
+            src="Images/Grass4.jpg"
+            alt="Freshly cut rear garden on a sunny day, showing a clean striped finish"
+            loading="lazy"
+            class="work__img"
+          />
+        </figure>
+
+        <figure class="work__figure">
+          <img
+            src="Images/Grass9.jpg"
+            alt="Lawn being cut with a push mower visible mid-job"
+            loading="lazy"
+            class="work__img"
+          />
+        </figure>
+
+        <figure class="work__figure">
+          <img
+            src="Images/Grass7.jpg"
+            alt="Neat rear garden with green timber fencing in the background"
+            loading="lazy"
+            class="work__img"
+          />
+        </figure>
+
+        <figure class="work__figure">
+          <img
+            src="Images/IMG20260423172924.jpg"
+            alt="Large lawn showing neat mowing stripes in warm evening light"
+            loading="lazy"
+            class="work__img"
+          />
+        </figure>
+
+        <figure class="work__figure">
+          <img
+            src="Images/IMG20260423173010.jpg"
+            alt="Large open garden in bright sunshine with the house visible behind it"
+            loading="lazy"
+            class="work__img"
+          />
+        </figure>
+
+        <figure class="work__figure">
+          <img
+            src="Images/IMG20260410160227.jpg"
+            alt="Planted garden borders with ornamental shrubs after a maintenance job"
+            loading="lazy"
+            class="work__img"
+          />
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       SECTION 5 — ABOUT
+       Asymmetric split: photo left, text content right.
+  ====================================================== -->
+  <section class="about" id="about">
+    <div class="about__inner">
+
+      <!-- About section image: images/about-lawn.jpg
+           To swap the photo, replace the file at that path — no CSS changes needed. -->
+      <div class="about__photo" aria-hidden="true"></div>
+
+      <div class="about__text">
+        <h2 class="section-heading">Hi, I'm Ben</h2>
+        <p class="about__para">I run Callaghan Lawncare — a small, local grass cutting service right here in Ellesmere Port. I take pride in honest work, fair prices, and leaving every garden better than I found it. I'm available Thursday, Friday, and Saturday, and I always offer reduced rates for elderly or vulnerable clients.</p>
+
+        <!-- Trust icons: using unicode symbols, no icon libraries required -->
+        <ul class="about__trust" aria-label="Key facts">
+          <li class="about__trust-item">
+            <span class="about__trust-icon" aria-hidden="true">🗓️</span>
+            <span>Available Thu–Sat</span>
+          </li>
+          <li class="about__trust-item">
+            <span class="about__trust-icon" aria-hidden="true">📍</span>
+            <span>Based in Ellesmere Port</span>
+          </li>
+          <li class="about__trust-item">
+            <span class="about__trust-icon" aria-hidden="true">💚</span>
+            <span>Reduced rates for elderly clients</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       SECTION 6 — QUOTE FORM
+       Formspree handles submission — no server needed.
+       JS intercepts submit to show a thank-you message.
+  ====================================================== -->
+  <section class="quote" id="quote">
+    <div class="quote__inner">
+      <div class="quote__header">
+        <h2 class="section-heading">Get a Free Quote</h2>
+        <p class="quote__sub">Leave your details and I'll get back to you as soon as possible.</p>
+      </div>
+
+      <form
+        class="quote__form"
+        id="quoteForm"
+        action="https://formspree.io/f/xwvzdpzj"
+        method="POST"
+        novalidate
+      >
+        <div class="form-field">
+          <label for="name" class="form-field__label">Full Name</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            class="form-field__input"
+            placeholder="e.g. Jane Smith"
+            required
+          />
+        </div>
+
+        <div class="form-field">
+          <label for="phone" class="form-field__label">Phone Number</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            class="form-field__input"
+            placeholder="e.g. 07700 900000"
+            required
+          />
+        </div>
+
+        <div class="form-field">
+          <label for="email" class="form-field__label">Email Address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            class="form-field__input"
+            placeholder="e.g. jane@example.com"
+            required
+          />
+        </div>
+
+        <button type="submit" class="btn btn--submit">Send Enquiry</button>
+
+        <!-- Thank-you message — hidden by default, shown via JS after submit -->
+        <p class="quote__thanks" id="thankYou" aria-live="polite" hidden>
+          Thanks! I'll be in touch soon. — Ben
+        </p>
+      </form>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       SECTION 7 — FOOTER
+  ====================================================== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <span class="footer__copy">© 2026 Callaghan Lawncare</span>
+      <a href="tel:07361701609" class="footer__phone">07361701609</a>
+      <a href="#" class="footer__facebook" rel="noopener noreferrer">Find us on Facebook</a>
+    </div>
+    <p class="footer__tagline">Ellesmere Port | Grass Cutting &amp; Garden Tidy-Ups | Thu–Sat</p>
+  </footer>
+
+
+  <!-- =====================================================
+       LIGHTBOX OVERLAY
+       Hidden by default via CSS (display: none).
+       JS adds .is-open to show it when a gallery image is clicked.
+       role="dialog" + aria-modal="true" tells screen readers
+       this is a modal layer above the page content.
+       The image is a direct child of the flex overlay — this makes
+       the "click outside to close" logic precise: e.target === lightbox
+       only when the click lands on the dark backdrop, not on the image.
+  ====================================================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+
+    <!-- Prev/next arrows — 52×52px minimum for comfortable touch targets -->
+    <button class="lightbox__arrow lightbox__arrow--prev" id="lightboxPrev" aria-label="Previous image">&#8249;</button>
+    <button class="lightbox__arrow lightbox__arrow--next" id="lightboxNext" aria-label="Next image">&#8250;</button>
+
+    <!-- Close button — top-right corner, same tap-target size as arrows -->
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close image viewer">&#10005;</button>
+
+    <!-- The enlarged image. src and alt are set by JS when opening. -->
+    <img class="lightbox__img" id="lightboxImg" src="" alt="" />
+
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
